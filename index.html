@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PGHD Business Card</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      background: #e9eee9;
+      font-family: 'Noto Sans JP', sans-serif;
+      color: #f5f5ef;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      min-height: 330px;
+      padding: 42px;
+      background: #183b32;
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(20, 45, 35, 0.18);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .top {
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: #b7c9bd;
+    }
+
+    .brand {
+      margin-top: 30px;
+    }
+
+    .brand h1 {
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: 5px;
+    }
+
+    .brand h2 {
+      margin-top: 5px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      color: #c4d4c8;
+    }
+
+    .description {
+      margin-top: 15px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: #dce5dd;
+    }
+
+    .bottom {
+      margin-top: 38px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .name {
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .university {
+      margin-top: 7px;
+      font-size: 12px;
+      color: #c4d4c8;
+    }
+
+    .role {
+      margin-top: 4px;
+      font-size: 11px;
+      color: #b7c9bd;
+    }
+
+    .email {
+      font-size: 11px;
+      color: #dce5dd;
+      text-align: right;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: #9fb6a7;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 28px;
+        min-height: 340px;
+      }
+
+      .brand h1 {
+        font-size: 40px;
+      }
+
+      .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .email {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div>
+      <div class="top">東西大学 · 学生プロジェクトチーム</div>
+
+      <div class="brand">
+        <h1>PGHD</h1>
+        <h2>ヘルスケアイノベーション</h2>
+
+        <p class="description">
+          音声を活用したシニア向け健康管理サービス
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <div class="bottom">
+        <div>
+          <div class="name">ク・ボングク | KOO BON GUK</div>
+          <div class="university">東西大学（Dongseo University）</div>
+          <div class="role">学生プロジェクトチーム</div>
+        </div>
+
+        <a class="email" href="mailto:bongug24@gmail.com">
+          メール：bongug24@gmail.com
+        </a>
+      </div>
+
+      <div class="footer">
+        PGHD · HEALTHCARE INNOVATION
+      </div>
+    </div>
+  </main>
+</body>
+</html>
